@@ -10,7 +10,7 @@ model = joblib.load('models/rf_aqi_model.joblib')
 # 2. Input today's live sensor data 
 # (You can change these numbers live during your presentation to show how the model reacts!)
 todays_data = pd.DataFrame({
-    'aqi': [160],     # Example: Today's AQI is High
+    'aqi': [228],     # Example: Today's AQI is High
     'pm25': [65.5],   # Example: High PM2.5
     'pm10': [90.2]    # Example: High PM10
 })
